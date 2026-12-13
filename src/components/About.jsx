@@ -5,7 +5,7 @@ const About = () => {
   const stats = [
     { icon: Code, label: 'Projects Completed', value: '5+' },
     { icon: Award, label: 'Certifications', value: '10+' },
-    { icon: GraduationCap, label: 'CGPA', value: '8.43 (First Year)' }
+    { icon: GraduationCap, label: 'CGPA', value: '8.48 (First Year)' }
   ];
 
   return (
@@ -48,7 +48,7 @@ const About = () => {
                 </div>
                 <span className="text-gray-400 text-sm">2024 - 2028</span>
               </div>
-              <p className="text-gray-400">Current CGPA: <span className="text-emerald-400 font-semibold">8.22</span> </p>
+              <p className="text-gray-400">Current CGPA: <span className="text-emerald-400 font-semibold">8.07</span> </p>
             </div>
 
             <div className="portfolio-card reveal-card" style={{ "--reveal-delay": "90ms" }}>

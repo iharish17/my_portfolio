@@ -117,7 +117,7 @@ const Hero = ({ onResumeClick, socialLinks = [] }) => {
             drop-shadow(22px 0 40px rgba(16, 185, 129, 0.42));
         }
 
-        /* Removed animation as per the requirement */
+        /* Removed animation */
       `}</style>
     </section>
   );
